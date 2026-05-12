@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1609630875171-b1321377ee65?q=80&w=1200&auto=format&fit=crop">
+
+        <div class="card-content">
+          <h3>BMW S1000RR</h3>
+          <div class="price">938.000.000 VNĐ</div>
+          <p>Superbike Đức nổi tiếng với hiệu năng và công nghệ.</p>
+
+          <a class="btn" href="https://forms.gle/your-google-form-link">Đặt Hàng</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1580310614729-ccd69652491d?q=80&w=1200&auto=format&fit=crop">
+
+        <div class="card-content">
+          <h3>Yamaha R1</h3>
+          <div class="price">729.000.000 VNĐ</div>
+          <p>Mẫu sportbike đình đám với phong cách đường đua MotoGP.</p>
+
+          <a class="btn" href="https://forms.gle/your-google-form-link">Đặt Hàng</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1622186477895-f2af6a0f5a97?q=80&w=1200&auto=format&fit=crop">
+
+        <div class="card-content">
+          <h3>Honda CBR1000RR</h3>
+          <div class="price">949.000.000 VNĐ</div>
+          <p>Thiết kế sắc bén và khả năng vận hành vượt trội.</p>
+
+          <a class="btn" href="https://forms.gle/your-google-form-link">Đặt Hàng</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1558980394-df9d3d2d1ae4?q=80&w=1200&auto=format&fit=crop">
+
+        <div class="card-content">
+          <h3>Suzuki Hayabusa</h3>
+          <div class="price">799.000.000 VNĐ</div>
+          <p>Huyền thoại tốc độ với kiểu dáng khí động học đặc trưng.</p>
+
+          <a class="btn" href="https://forms.gle/your-google-form-link">Đặt Hàng</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <h2>Về Chúng Tôi</h2>
+
+    <p>
+      MotorVN chuyên cung cấp các dòng xe phân khối lớn chính hãng,
+      hỗ trợ trả góp, bảo hành toàn quốc và tư vấn tận tình.
+      Chúng tôi mang đến trải nghiệm mua xe đẳng cấp cho mọi biker.
+    </p>
+  </section>
+
+  <section class="contact" id="contact">
+
+    <h2>Liên Hệ</h2>
+
+    <p>Email: motorvn@gmail.com</p>
+    <p>Số điện thoại: 0123 456 789</p>
+    <p>Địa chỉ: Hà Nội, Việt Nam</p>
+
+  </section>
+
+  <footer>
+    © 2026 MotorVN - Website Xe Phân Khối Lớn
+  </footer>
+
+</body>
+</html>
